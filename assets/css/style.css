@@ -264,8 +264,7 @@ body.is-menu-open { overflow: hidden; }
   display: grid; grid-template-columns: 170px 1fr; gap: 12px 36px; align-items: center;
   padding: clamp(22px, 2.6vw, 32px) clamp(22px, 3vw, 44px);
   background: var(--bg-2);
-  border: 1px solid rgba(201, 164, 95, .45);
-  border-top: 3px solid var(--red);
+  border: 1px solid var(--gold);
   box-shadow: 0 24px 50px rgba(0, 0, 0, .5);
 }
 .news__title { display: flex; align-items: center; gap: 12px; font-family: var(--ff-mincho); font-size: 24px; font-weight: 800; letter-spacing: .16em; line-height: 1.4; }
