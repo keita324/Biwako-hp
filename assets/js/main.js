@@ -35,6 +35,7 @@
     window.addEventListener('load', function () {
       items.forEach(function (el) {
         var img = $('img', el);
+        if (img && img.dataset.srcset) img.srcset = img.dataset.srcset;
         if (img && img.dataset.src) img.src = img.dataset.src;
       });
     });
@@ -121,12 +122,21 @@
       var shown = 0;
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
-        entry.target.style.setProperty('--d', (shown * 0.12) + 's');
-        entry.target.classList.add('is-in');
-        io.unobserve(entry.target);
+        var el = entry.target;
+        el.style.setProperty('--d', (shown * 0.06) + 's');
+        io.unobserve(el);
         shown++;
+        var img = el.classList.contains('js-curtain') && $('img', el);
+        /* 写真は読み込みが終わってから開く */
+        if (img && !img.complete) {
+          var open = function () { el.classList.add('is-in'); };
+          img.addEventListener('load', open, { once: true });
+          img.addEventListener('error', open, { once: true });
+        } else {
+          el.classList.add('is-in');
+        }
       });
-    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
+    }, { rootMargin: '0px 0px 10% 0px', threshold: 0 });
     targets.forEach(function (el) { io.observe(el); });
   })();
 })();
