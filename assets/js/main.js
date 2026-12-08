@@ -92,6 +92,12 @@
       });
       if (focus) btn.focus();
     }
+    $$('a[data-tab]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var b = document.getElementById(a.dataset.tab);
+        if (b) select(b);
+      });
+    });
     btns.forEach(function (b, i) {
       b.addEventListener('click', function () { select(b); });
       b.addEventListener('keydown', function (e) {
