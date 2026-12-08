@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>びわ湖大花火大会 2026 | 公式ホームページ</title>
   <meta name="description" content="びわ湖大花火大会の公式ホームページ。2026年8月6日（木）19:30〜20:30、滋賀県営大津港沖水面一帯で開催。40th Anniversary。">
-  <meta name="theme-color" content="#0b0b14">
+  <meta name="theme-color" content="#0c0a0f">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="びわ湖大花火大会">
   <meta property="og:title" content="びわ湖大花火大会 2026 | 公式ホームページ">
@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/img/photo/hero-1.webp">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>document.documentElement.classList.add('js');</script>
@@ -26,127 +26,140 @@
 <!-- ヘッダー -->
 <header class="header" id="header">
   <a href="#top" class="header__logo"><img src="assets/img/logo.png" alt="びわ湖大花火大会 2026" width="708" height="422"></a>
-  <nav class="gnav" id="gnav" aria-label="メインメニュー">
-    <ul class="gnav__list">
-      <li><a href="#about">大会について</a></li>
-      <li><a href="#outline">開催概要</a></li>
-      <li><a href="#ticket">チケット</a></li>
-      <li><a href="#map">会場マップ</a></li>
-      <li><a href="#access">アクセス</a></li>
-      <li><a href="#notice">観覧のご注意</a></li>
-      <li><a href="#contact">お問い合わせ</a></li>
-    </ul>
-    <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red gnav__cta" target="_blank" rel="noopener">チケットを申し込む</a>
-  </nav>
-  <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red btn--sm header__cta" target="_blank" rel="noopener">チケットを申し込む</a>
-  <button type="button" class="menu-btn" aria-controls="gnav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span></button>
+  <div class="header__right">
+    <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="header__ticket" target="_blank" rel="noopener">チケット</a>
+    <button type="button" class="menu-btn" aria-controls="menu" aria-expanded="false">
+      <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>
+      <span class="menu-btn__label">メニュー</span>
+    </button>
+  </div>
 </header>
 
-<!-- ファーストビュー -->
+<!-- メニュー（全画面） -->
+<div class="menu" id="menu">
+  <div class="menu__bg" aria-hidden="true"><img src="assets/img/photo/g-3.webp" alt=""></div>
+  <nav class="menu__nav" aria-label="メインメニュー">
+    <ol class="menu__list">
+      <li><a href="#about"><span class="menu__no">一</span>大会について</a></li>
+      <li><a href="#outline"><span class="menu__no">二</span>開催概要</a></li>
+      <li><a href="#ticket"><span class="menu__no">三</span>観覧チケット</a></li>
+      <li><a href="#gallery"><span class="menu__no">四</span>写真</a></li>
+      <li><a href="#place"><span class="menu__no">五</span>会場・アクセス</a></li>
+      <li><a href="#notice"><span class="menu__no">六</span>観覧のご注意</a></li>
+      <li><a href="#contact"><span class="menu__no">七</span>お問い合わせ</a></li>
+    </ol>
+  </nav>
+  <div class="menu__foot">
+    <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red" target="_blank" rel="noopener">チケットを申し込む<span class="btn__arrow" aria-hidden="true"></span></a>
+    <p class="menu__date">2026年8月6日（木）19:30〜20:30</p>
+  </div>
+</div>
+
+<!-- ファーストビュー：アーチ窓の写真が、スクロールで画面いっぱいに広がる -->
 <section class="hero" id="top" aria-label="びわ湖大花火大会 2026">
-  <div class="hero__bg" aria-hidden="true">
-    <div class="hero__slide is-active"><img src="assets/img/photo/hero-1.webp" alt="" fetchpriority="high"></div>
-    <div class="hero__slide"><img data-src="assets/img/photo/hero-3.webp" alt=""></div>
-    <div class="hero__slide"><img data-src="assets/img/photo/hero-2.webp" alt=""></div>
-    <div class="hero__slide"><img data-src="assets/img/photo/hero-4.webp" alt=""></div>
-  </div>
-
-  <div class="hero__body">
-    <p class="hero__badge" aria-label="40th Anniversary"><span class="hero__badge-num">40<sup>th</sup></span><span class="hero__badge-txt">Anniversary</span></p>
-    <h1 class="hero__logo"><img src="assets/img/logo.png" alt="びわ湖大花火大会 2026" width="708" height="422"></h1>
-    <p class="hero__date">
-      <span class="hero__year">2026年</span><span class="hero__md"><b>8</b>月<b>6</b>日</span><span class="hero__dow">（木）</span>
-    </p>
-    <p class="hero__time">19:30〜20:30<small>（予定）</small></p>
-    <p class="hero__venue">滋賀県営大津港沖水面一帯</p>
-    <div class="hero__actions">
-      <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red btn--lg" target="_blank" rel="noopener" id="heroCta">チケットを申し込む<span class="btn__arrow" aria-hidden="true"></span></a>
-      <a href="#outline" class="textlink">開催概要を見る</a>
+  <div class="hero__stage">
+    <div class="hero__window" aria-hidden="true">
+      <div class="hero__slide is-active"><img src="assets/img/photo/hero-1.webp" alt="" fetchpriority="high"></div>
+      <div class="hero__slide"><img data-src="assets/img/photo/hero-3.webp" alt=""></div>
+      <div class="hero__slide"><img data-src="assets/img/photo/hero-2.webp" alt=""></div>
     </div>
-  </div>
 
-  <div class="hero__progress" aria-hidden="true">
-    <span class="hero__count"><b>01</b> / 04</span>
-    <span class="hero__bars"><i class="is-active"></i><i></i><i></i><i></i></span>
+    <p class="hero__anniv" aria-label="40th Anniversary"><span>40<sup>th</sup></span> Anniversary</p>
+    <p class="hero__tate hero__tate--l" aria-label="2026年8月6日（木）"><span>二〇二六年</span><span><em>八</em>月<em>六</em>日 木曜日</span></p>
+    <p class="hero__tate hero__tate--r">滋賀県営大津港沖水面一帯</p>
+
+    <div class="hero__center">
+      <h1 class="hero__logo"><img src="assets/img/logo.png" alt="びわ湖大花火大会 2026" width="708" height="422"></h1>
+      <p class="hero__time">19:30〜20:30<small>（予定）</small></p>
+    </div>
+
+    <p class="hero__scroll" aria-hidden="true"><span>スクロール</span></p>
   </div>
-  <a href="#news" class="hero__scroll" aria-label="下へスクロール"><span></span></a>
 </section>
 
 <main id="main">
 
+  <!-- 流れる文字 -->
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>びわ湖大花火大会</span><i></i><span class="band__en">40th Anniversary</span><i></i><span>二〇二六年八月六日</span><i></i>
+      <span>びわ湖大花火大会</span><i></i><span class="band__en">40th Anniversary</span><i></i><span>二〇二六年八月六日</span><i></i>
+    </div>
+  </div>
+
   <!-- お知らせ -->
-  <section class="news" id="news" aria-labelledby="news-title">
+  <section class="news" aria-labelledby="news-title">
     <div class="wrap news__inner">
       <h2 class="news__title" id="news-title">お知らせ</h2>
-      <ul class="news__list js-reveal">
-        <li>
+      <ul class="news__list">
+        <li class="js-up">
           <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" target="_blank" rel="noopener">
-            <time datetime="2026-05-23">2026.05.23</time><span class="news__tag">チケット</span><span class="news__text">一般発売の受付を開始しました</span>
+            <time datetime="2026-05-23">2026.5.23</time><span>一般発売の受付を開始しました</span>
           </a>
         </li>
-        <li>
+        <li class="js-up">
           <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" target="_blank" rel="noopener">
-            <time datetime="2026-05-20">2026.05.20</time><span class="news__tag">チケット</span><span class="news__text">リセール受付を開始しました（先行受付購入者）</span>
+            <time datetime="2026-05-20">2026.5.20</time><span>リセール受付を開始しました（先行受付購入者）</span>
           </a>
         </li>
       </ul>
     </div>
   </section>
 
-  <!-- 大会について -->
+  <!-- 一 大会について -->
   <section class="about" id="about" aria-labelledby="about-title">
-    <div class="about__num" aria-hidden="true">40</div>
+    <p class="about__big" aria-hidden="true">40<sup>th</sup></p>
     <div class="wrap about__inner">
+      <figure class="about__photo js-curtain"><img src="assets/img/photo/hero-2.webp" alt="" loading="lazy" decoding="async"></figure>
       <div class="about__text">
-        <h2 class="sec-title js-split" id="about-title">湖に咲く、節目の夏</h2>
-        <div class="about__lead js-reveal">
-          <p>夏の夜、びわ湖の水面いっぱいに大輪の花火が開きます。</p>
-          <p>夜空に広がる光と、湖面に映るもうひとつの花火。<br>湖のまち大津ならではの景色です。</p>
-          <p>2026年、びわ湖大花火大会は<br>40th Anniversaryを迎えます。<br>節目の夏を、ぜひ会場でご覧ください。</p>
+        <h2 class="chapter chapter--tate" id="about-title"><span class="chapter__no">一</span><span class="chapter__name">大会について</span></h2>
+        <div class="about__poem js-up">
+          <p>夏の夜、びわ湖の水面いっぱいに</p>
+          <p>大輪の花火が開きます。</p>
+          <p class="gap">夜空に広がる光と、</p>
+          <p>湖面に映るもうひとつの花火。</p>
+          <p class="gap">二〇二六年、</p>
+          <p>びわ湖大花火大会は節目の年を迎えます。</p>
+          <p>今年の夏も、ぜひ会場でご覧ください。</p>
         </div>
-        <a href="#outline" class="textlink js-reveal">開催概要を見る</a>
-      </div>
-      <div class="about__photos" aria-hidden="true">
-        <figure class="about__ph about__ph--a js-reveal"><img src="assets/img/photo/hero-2.webp" alt="" loading="lazy" decoding="async" class="js-parallax" data-speed="-0.06"></figure>
-        <figure class="about__ph about__ph--b js-reveal"><img src="assets/img/photo/red.webp" alt="" loading="lazy" decoding="async" class="js-parallax" data-speed="0.05"></figure>
       </div>
     </div>
   </section>
 
-  <!-- 開催概要 -->
+  <!-- 二 開催概要 -->
   <section class="outline" id="outline" aria-labelledby="outline-title">
     <div class="wrap">
-      <h2 class="sec-title js-split" id="outline-title">開催概要</h2>
+      <h2 class="chapter" id="outline-title"><span class="chapter__no">二</span><span class="chapter__name">開催概要</span></h2>
       <div class="outline__grid">
-        <dl class="outline__list js-reveal">
-          <div><dt>開催日</dt><dd class="outline__big">2026年8月6日（木）</dd></div>
-          <div><dt>開催時間</dt><dd class="outline__big">19:30〜20:30<small>（予定）</small></dd></div>
-          <div><dt>会場</dt><dd>滋賀県営大津港沖水面一帯</dd></div>
-          <div><dt>主催</dt><dd>びわ湖大花火大会実行委員会</dd></div>
+        <p class="outline__day js-up" aria-hidden="true"><span class="outline__m">8</span><span class="outline__dot"></span><span class="outline__d">6</span><span class="outline__w">木</span></p>
+        <dl class="outline__list">
+          <div class="js-up"><dt>開催日</dt><dd>2026年8月6日（木）</dd></div>
+          <div class="js-up"><dt>開催時間</dt><dd>19:30〜20:30<small>（予定）</small></dd></div>
+          <div class="js-up"><dt>会場</dt><dd>滋賀県営大津港沖水面一帯</dd></div>
+          <div class="js-up"><dt>主催</dt><dd>びわ湖大花火大会実行委員会</dd></div>
         </dl>
-        <div class="outline__note js-reveal">
-          <p class="outline__note-title">観覧にはチケットが必要です</p>
-          <p>会場内での観覧には、チケットが必要です。<br>3歳以上の方は、チケットが必要となります。</p>
-          <a href="#ticket" class="textlink">チケットについて</a>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- チケット -->
+  <!-- 三 観覧チケット：チケットの形をしたカード -->
   <section class="ticket" id="ticket" aria-labelledby="ticket-title">
-    <div class="ticket__bg" aria-hidden="true"><img src="assets/img/photo/hero-4.webp" alt="" loading="lazy" decoding="async" class="js-parallax" data-speed="0.08"></div>
-    <div class="wrap ticket__inner">
-      <h2 class="sec-title js-split" id="ticket-title">観覧チケット</h2>
-      <div class="ticket__body js-reveal">
-        <p>会場内での観覧には、チケットが必要です。<br>一部席種を除き、全て電子チケットでの受取りになります。</p>
-        <p>お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br><small>※dアカウントはドコモ回線契約者以外でもご登録が可能です。</small></p>
+    <div class="wrap">
+      <h2 class="chapter" id="ticket-title"><span class="chapter__no">三</span><span class="chapter__name">観覧チケット</span></h2>
+      <div class="stub js-up">
+        <div class="stub__main">
+          <p class="stub__lead">会場内での観覧には、チケットが必要です。</p>
+          <p>一部席種を除き、全て電子チケットでの受取りになります。</p>
+          <p>お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br><small>※dアカウントはドコモ回線契約者以外でもご登録が可能です。</small></p>
+          <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red btn--wide" target="_blank" rel="noopener">チケットを申し込む<span class="btn__arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="stub__side" aria-hidden="true">
+          <p class="stub__logo"><img src="assets/img/logo.png" alt="" width="708" height="422" loading="lazy"></p>
+          <p class="stub__day">2026.8.6</p>
+          <p class="stub__time">19:30〜20:30</p>
+        </div>
       </div>
-      <div class="ticket__actions js-reveal">
-        <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red btn--lg" target="_blank" rel="noopener">チケットを申し込む<span class="btn__arrow" aria-hidden="true"></span></a>
-        <p class="ticket__sub">席種・価格・申込方法はチケットサイトでご確認ください。</p>
-      </div>
-      <ul class="ticket__links js-reveal">
+      <ul class="ticket__links">
         <li><a href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">抽選応募履歴を確認</a></li>
         <li><a href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">購入履歴（マイチケット）</a></li>
         <li><a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ（外部サイト）</a></li>
@@ -154,59 +167,65 @@
     </div>
   </section>
 
-  <!-- 写真 -->
-  <section class="gallery" aria-label="びわ湖大花火大会の写真">
-    <div class="gallery__track">
-      <figure class="gallery__item gallery__item--w"><img src="assets/img/photo/g-1.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item"><img src="assets/img/photo/night-blue.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item gallery__item--w"><img src="assets/img/photo/g-3.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item"><img src="assets/img/photo/city.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item gallery__item--w"><img src="assets/img/photo/g-2.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item"><img src="assets/img/photo/lakeside.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item gallery__item--w"><img src="assets/img/photo/g-5.webp" alt="" loading="lazy" decoding="async"></figure>
-      <figure class="gallery__item"><img src="assets/img/photo/blue.webp" alt="" loading="lazy" decoding="async"></figure>
-    </div>
-  </section>
-
-  <!-- 会場マップ -->
-  <section class="map" id="map" aria-labelledby="map-title">
+  <!-- 四 写真 -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 class="sec-title js-split" id="map-title">会場マップ</h2>
-        <p class="sec-head__note">※会場マップは随時更新いたします。</p>
+      <h2 class="chapter" id="gallery-title"><span class="chapter__no">四</span><span class="chapter__name">写真</span></h2>
+      <div class="gallery__grid">
+        <figure class="g g--1 js-curtain"><img src="assets/img/photo/g-1.webp" alt="びわ湖の夜空に広がる花火" loading="lazy" decoding="async"></figure>
+        <figure class="g g--2 js-curtain"><img src="assets/img/photo/night-blue.webp" alt="湖上に上がる青い花火" loading="lazy" decoding="async"></figure>
+        <figure class="g g--3 js-curtain"><img src="assets/img/photo/city.webp" alt="大津の街と花火" loading="lazy" decoding="async"></figure>
+        <figure class="g g--4 js-curtain"><img src="assets/img/photo/g-3.webp" alt="湖面に映る花火" loading="lazy" decoding="async"></figure>
+        <figure class="g g--5 js-curtain"><img src="assets/img/photo/red.webp" alt="赤い花火" loading="lazy" decoding="async"></figure>
+        <figure class="g g--6 js-curtain"><img src="assets/img/photo/g-5.webp" alt="夜景と花火" loading="lazy" decoding="async"></figure>
       </div>
-      <figure class="map__fig js-reveal">
-        <a href="assets/img/map/map2026.pdf" target="_blank" rel="noopener"><img src="assets/img/map/map2026.webp" alt="びわ湖大花火大会 2026 会場マップ" width="1500" height="1060" loading="lazy" decoding="async"></a>
-      </figure>
-      <a href="assets/img/map/map2026.pdf" class="btn btn--line js-reveal" target="_blank" rel="noopener">PDF版会場マップを開く</a>
     </div>
   </section>
 
-  <!-- アクセス -->
-  <section class="access" id="access" aria-labelledby="access-title">
-    <div class="wrap access__inner">
-      <div class="access__text">
-        <h2 class="sec-title js-split" id="access-title">アクセス</h2>
-        <dl class="access__list js-reveal">
-          <div><dt>会場</dt><dd>滋賀県営大津港沖水面一帯</dd></div>
-          <div><dt>最寄り駅</dt><dd>京阪 びわ湖浜大津駅<br>JR 大津駅</dd></div>
-        </dl>
-        <div class="access__alert js-reveal">
-          <p>会場一帯は大混雑が予想されます。</p>
-          <p>交通規制により周辺道路は非常に混み合いますので、公共交通機関でのご来場にご協力下さい。</p>
+  <!-- 五 会場・アクセス（タブ） -->
+  <section class="place" id="place" aria-labelledby="place-title">
+    <div class="wrap">
+      <h2 class="chapter" id="place-title"><span class="chapter__no">五</span><span class="chapter__name">会場・アクセス</span></h2>
+      <div class="tabs" role="tablist" aria-label="会場・アクセス">
+        <button type="button" class="tabs__btn is-active" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true">会場マップ</button>
+        <button type="button" class="tabs__btn" role="tab" id="tab-access" aria-controls="panel-access" aria-selected="false" tabindex="-1">アクセス</button>
+      </div>
+
+      <div class="panel" id="panel-map" role="tabpanel" aria-labelledby="tab-map">
+        <figure class="panel__map">
+          <a href="assets/img/map/map2026.pdf" target="_blank" rel="noopener"><img src="assets/img/map/map2026.webp" alt="びわ湖大花火大会 2026 会場マップ" width="1500" height="1060" loading="lazy" decoding="async"></a>
+        </figure>
+        <div class="panel__foot">
+          <p>※会場マップは随時更新いたします。</p>
+          <a href="assets/img/map/map2026.pdf" class="btn btn--line" target="_blank" rel="noopener">PDF版会場マップを開く</a>
         </div>
       </div>
-      <div class="access__map js-reveal">
-        <iframe src="https://maps.google.com/maps?q=%E5%A4%A7%E6%B4%A5%E6%B8%AF&amp;z=15&amp;output=embed" title="大津港周辺の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      <div class="panel" id="panel-access" role="tabpanel" aria-labelledby="tab-access" hidden>
+        <div class="access">
+          <div class="access__text">
+            <dl class="access__list">
+              <div><dt>会場</dt><dd>滋賀県営大津港沖水面一帯</dd></div>
+              <div><dt>最寄り駅</dt><dd>京阪 びわ湖浜大津駅<br>JR 大津駅</dd></div>
+            </dl>
+            <div class="access__alert">
+              <p>会場一帯は大混雑が予想されます。</p>
+              <p>交通規制により周辺道路は非常に混み合いますので、公共交通機関でのご来場にご協力下さい。</p>
+            </div>
+          </div>
+          <div class="access__map">
+            <iframe src="https://maps.google.com/maps?q=%E5%A4%A7%E6%B4%A5%E6%B8%AF&amp;z=15&amp;output=embed" title="大津港周辺の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 観覧のご注意 -->
+  <!-- 六 観覧のご注意：明るい紙面 -->
   <section class="notice" id="notice" aria-labelledby="notice-title">
-    <div class="wrap">
-      <h2 class="sec-title js-split" id="notice-title">観覧のご注意</h2>
-      <ol class="notice__list js-stagger">
+    <div class="notice__paper js-up">
+      <h2 class="chapter chapter--dark" id="notice-title"><span class="chapter__no">六</span><span class="chapter__name">観覧のご注意</span></h2>
+      <ol class="notice__list">
         <li>会場一帯は大混雑が予想されます。</li>
         <li>交通規制により周辺道路は非常に混み合いますので、公共交通機関でのご来場にご協力下さい。</li>
         <li>3歳以上の方は、チケットが必要となります。</li>
@@ -225,48 +244,41 @@
     </div>
   </section>
 
-  <!-- お問い合わせ -->
+  <!-- 七 お問い合わせ -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 class="sec-title js-split" id="contact-title">お問い合わせ</h2>
+      <h2 class="chapter" id="contact-title"><span class="chapter__no">七</span><span class="chapter__name">お問い合わせ</span></h2>
       <div class="contact__grid">
-        <div class="contact__card js-reveal">
+        <div class="contact__item js-up">
           <p class="contact__label">その他のお問い合わせ</p>
           <p class="contact__name">びわ湖大花火大会コールセンター</p>
           <a href="tel:05055363944" class="contact__tel">050-5536-3944</a>
           <p class="contact__time">平日10:00-17:00</p>
           <p class="contact__note">※先行抽選受付期間中は土日も対応。<br>※大会当日のみ10:00-21:00まで開設</p>
         </div>
-        <div class="contact__card js-reveal">
+        <div class="contact__item js-up">
           <p class="contact__label">アカウント登録 / ご購入後のチケットに関するお問い合わせ</p>
           <p class="contact__name">d ticketカスタマーサポート</p>
-          <a href="https://dticket-support.zendesk.com/hc/ja" class="textlink" target="_blank" rel="noopener">サポートページを開く</a>
+          <a href="https://dticket-support.zendesk.com/hc/ja" class="arrowlink" target="_blank" rel="noopener">サポートページを開く</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- 締め -->
-  <section class="closing" aria-label="チケットのお申込み">
-    <div class="closing__bg" aria-hidden="true"><img src="assets/img/photo/closing.webp" alt="" loading="lazy" decoding="async"></div>
-    <div class="closing__body">
-      <p class="closing__date js-reveal">2026年8月6日（木）</p>
-      <p class="closing__copy js-split">今年の夏も、びわ湖で。</p>
-      <a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="btn btn--red btn--lg js-reveal" target="_blank" rel="noopener">チケットを申し込む<span class="btn__arrow" aria-hidden="true"></span></a>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap footer__inner">
+  <div class="footer__photo" aria-hidden="true"><img src="assets/img/photo/closing.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="footer__inner">
+    <p class="footer__anniv"><span>40<sup>th</sup></span> Anniversary</p>
     <a href="#top" class="footer__logo"><img src="assets/img/logo.png" alt="びわ湖大花火大会 2026" width="708" height="422" loading="lazy"></a>
+    <p class="footer__date">2026年8月6日（木）19:30〜20:30<br>滋賀県営大津港沖水面一帯</p>
     <ul class="footer__nav">
       <li><a href="#about">大会について</a></li>
       <li><a href="#outline">開催概要</a></li>
-      <li><a href="#ticket">チケット</a></li>
-      <li><a href="#map">会場マップ</a></li>
-      <li><a href="#access">アクセス</a></li>
+      <li><a href="#ticket">観覧チケット</a></li>
+      <li><a href="#gallery">写真</a></li>
+      <li><a href="#place">会場・アクセス</a></li>
       <li><a href="#notice">観覧のご注意</a></li>
       <li><a href="#contact">お問い合わせ</a></li>
     </ul>
@@ -274,8 +286,6 @@
     <p class="footer__copy"><small>&copy; びわ湖大花火大会実行委員会</small></p>
   </div>
 </footer>
-
-<a href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/" class="dock" id="dock" target="_blank" rel="noopener">チケットを申し込む<span class="btn__arrow" aria-hidden="true"></span></a>
 
 <script src="assets/js/main.js" defer></script>
 </body>
