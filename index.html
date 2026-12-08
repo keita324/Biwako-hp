@@ -40,13 +40,13 @@
   <div class="menu__bg" aria-hidden="true"><img src="assets/img/photo/g-3.webp" alt=""></div>
   <nav class="menu__nav" aria-label="メインメニュー">
     <ol class="menu__list">
-      <li><a href="#about"><span class="menu__no">一</span>大会について</a></li>
-      <li><a href="#outline"><span class="menu__no">二</span>開催概要</a></li>
-      <li><a href="#ticket"><span class="menu__no">三</span>観覧チケット</a></li>
-      <li><a href="#gallery"><span class="menu__no">四</span>写真</a></li>
-      <li><a href="#place"><span class="menu__no">五</span>会場・アクセス</a></li>
-      <li><a href="#notice"><span class="menu__no">六</span>観覧のご注意</a></li>
-      <li><a href="#contact"><span class="menu__no">七</span>お問い合わせ</a></li>
+      <li><a href="#about"><span class="menu__no">01</span>大会について</a></li>
+      <li><a href="#outline"><span class="menu__no">02</span>開催概要</a></li>
+      <li><a href="#ticket"><span class="menu__no">03</span>観覧チケット</a></li>
+      <li><a href="#gallery"><span class="menu__no">04</span>写真</a></li>
+      <li><a href="#place"><span class="menu__no">05</span>会場・アクセス</a></li>
+      <li><a href="#notice"><span class="menu__no">06</span>観覧のご注意</a></li>
+      <li><a href="#contact"><span class="menu__no">07</span>お問い合わせ</a></li>
     </ol>
   </nav>
   <div class="menu__foot">
@@ -55,37 +55,24 @@
   </div>
 </div>
 
-<!-- ファーストビュー：アーチ窓の写真が、スクロールで画面いっぱいに広がる -->
+<!-- ファーストビュー：写真と文字がふわっと現れる -->
 <section class="hero" id="top" aria-label="びわ湖大花火大会 2026">
-  <div class="hero__stage">
-    <div class="hero__window" aria-hidden="true">
-      <div class="hero__slide is-active"><img src="assets/img/photo/hero-1.webp" alt="" fetchpriority="high"></div>
-      <div class="hero__slide"><img data-src="assets/img/photo/hero-3.webp" alt=""></div>
-      <div class="hero__slide"><img data-src="assets/img/photo/hero-2.webp" alt=""></div>
-    </div>
-
-    <p class="hero__anniv" aria-label="40th Anniversary"><span>40<sup>th</sup></span> Anniversary</p>
-    <p class="hero__tate hero__tate--l" aria-label="2026年8月6日（木）"><span>二〇二六年</span><span><em>八</em>月<em>六</em>日 木曜日</span></p>
-    <p class="hero__tate hero__tate--r">滋賀県営大津港沖水面一帯</p>
-
-    <div class="hero__center">
-      <h1 class="hero__logo"><img src="assets/img/logo.png" alt="びわ湖大花火大会 2026" width="708" height="422"></h1>
-      <p class="hero__time">19:30〜20:30<small>（予定）</small></p>
-    </div>
-
-    <p class="hero__scroll" aria-hidden="true"><span>スクロール</span></p>
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__slide is-active"><img src="assets/img/photo/hero-1.webp" alt="" fetchpriority="high"></div>
+    <div class="hero__slide"><img data-src="assets/img/photo/hero-3.webp" alt=""></div>
+    <div class="hero__slide"><img data-src="assets/img/photo/hero-2.webp" alt=""></div>
   </div>
+  <div class="hero__body">
+    <p class="hero__anniv" aria-label="40th Anniversary"><span>40<sup>th</sup></span> Anniversary</p>
+    <h1 class="hero__logo"><img src="assets/img/logo.png" alt="びわ湖大花火大会 2026" width="708" height="422"></h1>
+    <p class="hero__date">2026年<b>8</b>月<b>6</b>日<span>（木）</span></p>
+    <p class="hero__time">19:30〜20:30<small>（予定）</small></p>
+    <p class="hero__venue">滋賀県営大津港沖水面一帯</p>
+  </div>
+  <p class="hero__scroll" aria-hidden="true"><span>スクロール</span></p>
 </section>
 
 <main id="main">
-
-  <!-- 流れる文字 -->
-  <div class="band" aria-hidden="true">
-    <div class="band__track">
-      <span>びわ湖大花火大会</span><i></i><span class="band__en">40th Anniversary</span><i></i><span>二〇二六年八月六日</span><i></i>
-      <span>びわ湖大花火大会</span><i></i><span class="band__en">40th Anniversary</span><i></i><span>二〇二六年八月六日</span><i></i>
-    </div>
-  </div>
 
   <!-- お知らせ -->
   <section class="news" aria-labelledby="news-title">
@@ -106,19 +93,19 @@
     </div>
   </section>
 
-  <!-- 一 大会について -->
+  <!-- 大会について -->
   <section class="about" id="about" aria-labelledby="about-title">
     <p class="about__big" aria-hidden="true">40<sup>th</sup></p>
     <div class="wrap about__inner">
       <figure class="about__photo js-curtain"><img src="assets/img/photo/hero-2.webp" alt="" loading="lazy" decoding="async"></figure>
       <div class="about__text">
-        <h2 class="chapter chapter--tate" id="about-title"><span class="chapter__no">一</span><span class="chapter__name">大会について</span></h2>
+        <h2 class="chapter" id="about-title"><span class="chapter__no">01</span><span class="chapter__name">大会について</span></h2>
         <div class="about__poem js-up">
           <p>夏の夜、びわ湖の水面いっぱいに</p>
           <p>大輪の花火が開きます。</p>
           <p class="gap">夜空に広がる光と、</p>
           <p>湖面に映るもうひとつの花火。</p>
-          <p class="gap">二〇二六年、</p>
+          <p class="gap">2026年、</p>
           <p>びわ湖大花火大会は節目の年を迎えます。</p>
           <p>今年の夏も、ぜひ会場でご覧ください。</p>
         </div>
@@ -126,12 +113,12 @@
     </div>
   </section>
 
-  <!-- 二 開催概要 -->
+  <!-- 開催概要 -->
   <section class="outline" id="outline" aria-labelledby="outline-title">
     <div class="wrap">
-      <h2 class="chapter" id="outline-title"><span class="chapter__no">二</span><span class="chapter__name">開催概要</span></h2>
+      <h2 class="chapter" id="outline-title"><span class="chapter__no">02</span><span class="chapter__name">開催概要</span></h2>
       <div class="outline__grid">
-        <p class="outline__day js-up" aria-hidden="true"><span class="outline__m">8</span><span class="outline__dot"></span><span class="outline__d">6</span><span class="outline__w">木</span></p>
+        <figure class="outline__photo js-curtain"><img src="assets/img/photo/hero-4.webp" alt="湖上に広がる花火" loading="lazy" decoding="async"></figure>
         <dl class="outline__list">
           <div class="js-up"><dt>開催日</dt><dd>2026年8月6日（木）</dd></div>
           <div class="js-up"><dt>開催時間</dt><dd>19:30〜20:30<small>（予定）</small></dd></div>
@@ -142,10 +129,10 @@
     </div>
   </section>
 
-  <!-- 三 観覧チケット：チケットの形をしたカード -->
+  <!-- 観覧チケット：チケットの形をしたカード -->
   <section class="ticket" id="ticket" aria-labelledby="ticket-title">
     <div class="wrap">
-      <h2 class="chapter" id="ticket-title"><span class="chapter__no">三</span><span class="chapter__name">観覧チケット</span></h2>
+      <h2 class="chapter" id="ticket-title"><span class="chapter__no">03</span><span class="chapter__name">観覧チケット</span></h2>
       <div class="stub js-up">
         <div class="stub__main">
           <p class="stub__lead">会場内での観覧には、チケットが必要です。</p>
@@ -167,10 +154,10 @@
     </div>
   </section>
 
-  <!-- 四 写真 -->
+  <!-- 写真 -->
   <section class="gallery" id="gallery" aria-labelledby="gallery-title">
     <div class="wrap">
-      <h2 class="chapter" id="gallery-title"><span class="chapter__no">四</span><span class="chapter__name">写真</span></h2>
+      <h2 class="chapter" id="gallery-title"><span class="chapter__no">04</span><span class="chapter__name">写真</span></h2>
       <div class="gallery__grid">
         <figure class="g g--1 js-curtain"><img src="assets/img/photo/g-1.webp" alt="びわ湖の夜空に広がる花火" loading="lazy" decoding="async"></figure>
         <figure class="g g--2 js-curtain"><img src="assets/img/photo/night-blue.webp" alt="湖上に上がる青い花火" loading="lazy" decoding="async"></figure>
@@ -182,10 +169,10 @@
     </div>
   </section>
 
-  <!-- 五 会場・アクセス（タブ） -->
+  <!-- 会場・アクセス（タブ） -->
   <section class="place" id="place" aria-labelledby="place-title">
     <div class="wrap">
-      <h2 class="chapter" id="place-title"><span class="chapter__no">五</span><span class="chapter__name">会場・アクセス</span></h2>
+      <h2 class="chapter" id="place-title"><span class="chapter__no">05</span><span class="chapter__name">会場・アクセス</span></h2>
       <div class="tabs" role="tablist" aria-label="会場・アクセス">
         <button type="button" class="tabs__btn is-active" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true">会場マップ</button>
         <button type="button" class="tabs__btn" role="tab" id="tab-access" aria-controls="panel-access" aria-selected="false" tabindex="-1">アクセス</button>
@@ -221,10 +208,10 @@
     </div>
   </section>
 
-  <!-- 六 観覧のご注意：明るい紙面 -->
+  <!-- 観覧のご注意：明るい紙面 -->
   <section class="notice" id="notice" aria-labelledby="notice-title">
     <div class="notice__paper js-up">
-      <h2 class="chapter chapter--dark" id="notice-title"><span class="chapter__no">六</span><span class="chapter__name">観覧のご注意</span></h2>
+      <h2 class="chapter chapter--dark" id="notice-title"><span class="chapter__no">06</span><span class="chapter__name">観覧のご注意</span></h2>
       <ol class="notice__list">
         <li>会場一帯は大混雑が予想されます。</li>
         <li>交通規制により周辺道路は非常に混み合いますので、公共交通機関でのご来場にご協力下さい。</li>
@@ -244,10 +231,10 @@
     </div>
   </section>
 
-  <!-- 七 お問い合わせ -->
+  <!-- お問い合わせ -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 class="chapter" id="contact-title"><span class="chapter__no">七</span><span class="chapter__name">お問い合わせ</span></h2>
+      <h2 class="chapter" id="contact-title"><span class="chapter__no">07</span><span class="chapter__name">お問い合わせ</span></h2>
       <div class="contact__grid">
         <div class="contact__item js-up">
           <p class="contact__label">その他のお問い合わせ</p>

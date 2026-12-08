@@ -12,31 +12,22 @@
   if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('is-loaded'); }); });
 
   /* ------------------------------------------------------------------
-     スクロール：アーチ窓を画面いっぱいに広げる／ヘッダーの切り替え
+     ヘッダー：ファーストビューを過ぎたら背景をつける
      ------------------------------------------------------------------ */
   (function scroll() {
     var ticking = false;
     function update() {
       ticking = false;
-      var y = window.scrollY;
-      if (hero && !reduceMotion) {
-        var range = hero.offsetHeight - window.innerHeight;
-        var p = range > 0 ? Math.min(Math.max(y / range, 0), 1) : 0;
-        // 動き始めと終わりをなめらかに
-        p = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-        hero.style.setProperty('--p', p.toFixed(4));
-      }
-      if (header && hero) header.classList.toggle('is-scrolled', y > hero.offsetHeight - window.innerHeight * 0.4);
+      if (header && hero) header.classList.toggle('is-scrolled', window.scrollY > hero.offsetHeight * 0.7);
     }
     window.addEventListener('scroll', function () {
       if (!ticking) { ticking = true; requestAnimationFrame(update); }
     }, { passive: true });
-    window.addEventListener('resize', update);
     update();
   })();
 
   /* ------------------------------------------------------------------
-     アーチ窓の写真切り替え
+     ファーストビューの写真切り替え
      ------------------------------------------------------------------ */
   (function slides() {
     var items = $$('.hero__slide');
@@ -57,7 +48,7 @@
       items[index].classList.remove('is-active');
       items[next].classList.add('is-active');
       index = next;
-    }, 6000);
+    }, 7000);
   })();
 
   /* ------------------------------------------------------------------
