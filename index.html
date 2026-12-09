@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/photo/hp-1-1920.webp" imagesrcset="assets/img/photo/hp-1-1280.webp 1280w, assets/img/photo/hp-1-1920.webp 1920w, assets/img/photo/hp-1-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/photo/hp-1-1920.webp" imagesrcset="assets/img/photo/hp-1-1280.webp 1280w, assets/img/photo/hp-1-1920.webp 1920w, assets/img/photo/hp-1-2560.webp 2048w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -58,8 +58,8 @@
 <!-- ファーストビュー：写真と文字がふわっと現れ、各ページへのリンクも並べる -->
 <section class="hero" id="top" aria-label="びわ湖大花火大会 2026">
   <div class="hero__bg" aria-hidden="true">
-    <div class="hero__slide is-active"><img src="assets/img/photo/hp-1-1920.webp" srcset="assets/img/photo/hp-1-1280.webp 1280w, assets/img/photo/hp-1-1920.webp 1920w, assets/img/photo/hp-1-2560.webp 2560w" sizes="100vw" alt="" fetchpriority="high" decoding="async"></div>
-    <div class="hero__slide"><img data-src="assets/img/photo/hp-2-1920.webp" data-srcset="assets/img/photo/hp-2-1280.webp 1280w, assets/img/photo/hp-2-1920.webp 1920w, assets/img/photo/hp-2-2560.webp 2560w" sizes="100vw" alt=""></div>
+    <div class="hero__slide is-active"><img src="assets/img/photo/hp-1-1920.webp" srcset="assets/img/photo/hp-1-1280.webp 1280w, assets/img/photo/hp-1-1920.webp 1920w, assets/img/photo/hp-1-2560.webp 2048w" sizes="100vw" alt="" fetchpriority="high" decoding="async"></div>
+    <div class="hero__slide"><img data-src="assets/img/photo/hp-2-1920.webp" data-srcset="assets/img/photo/hp-2-1280.webp 1280w, assets/img/photo/hp-2-1920.webp 1920w, assets/img/photo/hp-2-2560.webp 2048w" sizes="100vw" alt=""></div>
   </div>
   <div class="hero__body">
     <p class="hero__anniv" aria-label="40th Anniversary"><span>40<sup>th</sup></span> Anniversary</p>
@@ -78,6 +78,7 @@
       <a href="#contact">お問い合わせ</a>
     </nav>
   </div>
+  <p class="photo-note photo-note--hero">※画像はイメージのため、差し替え予定です。</p>
 </section>
 
 <main id="main">
@@ -166,13 +167,14 @@
   <section class="gallery" id="gallery" aria-labelledby="gallery-title">
     <div class="wrap">
       <h2 class="chapter" id="gallery-title"><span class="chapter__no">04</span><span class="chapter__name">写真</span></h2>
+      <p class="photo-note photo-note--gallery">※画像はイメージのため、差し替え予定です。</p>
       <div class="gallery__grid">
-        <figure class="g g--1 js-curtain"><img src="assets/img/photo/g-1.webp" alt="湖面に映る青と紫の花火" decoding="async"></figure>
-        <figure class="g g--2 js-curtain"><img src="assets/img/photo/g-2.webp" alt="色とりどりの花火の列" decoding="async"></figure>
-        <figure class="g g--3 js-curtain"><img src="assets/img/photo/g-3.webp" alt="観覧席から見上げる花火" decoding="async"></figure>
-        <figure class="g g--4 js-curtain"><img src="assets/img/photo/g-4.webp" alt="湖上の打上げ" decoding="async"></figure>
-        <figure class="g g--5 js-curtain"><img src="assets/img/photo/g-5.webp" alt="大津の街に広がる赤い花火" decoding="async"></figure>
-        <figure class="g g--6 js-curtain"><img src="assets/img/photo/g-6.webp" alt="俯瞰で見る青い花火" decoding="async"></figure>
+        <figure class="g g--1 js-curtain"><img src="assets/img/photo/g-1.webp" alt="湖上いっぱいに広がる花火と大津の街" decoding="async"></figure>
+        <figure class="g g--2 js-curtain"><img src="assets/img/photo/g-2.webp" alt="湖面に映る色とりどりの花火" decoding="async"></figure>
+        <figure class="g g--3 js-curtain"><img src="assets/img/photo/g-3.webp" alt="夜景に重なる大輪の花火" decoding="async"></figure>
+        <figure class="g g--4 js-curtain"><img src="assets/img/photo/g-4.webp" alt="湖上に並ぶ打上げ" decoding="async"></figure>
+        <figure class="g g--5 js-curtain"><img src="assets/img/photo/g-5.webp" alt="青い大輪と街の灯り" decoding="async"></figure>
+        <figure class="g g--6 js-curtain"><img src="assets/img/photo/g-6.webp" alt="青一色に染まる花火" decoding="async"></figure>
       </div>
     </div>
   </section>

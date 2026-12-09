@@ -551,3 +551,9 @@ body.is-menu-open { overflow: hidden; }
   .js .hero__bg, .js .hero__body > * { opacity: 1; filter: none; transform: none; }
   .js .js-up, .js .js-curtain, .js .js-curtain img, .js .chapter .chapter__name, .js .chapter .chapter__no, .js .chapter::after { opacity: 1; transform: none; clip-path: none; }
 }
+
+/* 写真の注記 */
+.photo-note { margin: 0; font-size: 11px; letter-spacing: .06em; line-height: 1.5; color: rgba(255, 255, 255, .72); text-shadow: 0 1px 4px rgba(0, 0, 0, .8); }
+.photo-note--hero { position: absolute; z-index: 2; right: clamp(16px, 3vw, 40px); bottom: 84px; }
+.photo-note--gallery { margin: -8px 0 14px; text-align: right; text-shadow: none; color: var(--sub, rgba(238, 231, 218, .6)); }
+@media (max-width: 699px) { .photo-note--hero { right: 0; left: 0; text-align: center; top: 66px; bottom: auto; } }
