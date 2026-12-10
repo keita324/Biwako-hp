@@ -30,7 +30,7 @@
      動画：画面に入っている間だけ再生する
      ------------------------------------------------------------------ */
   (function videos() {
-    var list = $$('.hero__video, .fill__video');
+    var list = $$('.js-video');
     if (!list.length) return;
     if (reduceMotion || !('IntersectionObserver' in window)) {
       list.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
@@ -44,6 +44,25 @@
       });
     }, { rootMargin: '25% 0px 25% 0px' });
     list.forEach(function (v) { v.muted = true; io.observe(v); });
+  })();
+
+  /* ------------------------------------------------------------------
+     右のメニュー：いま見ている区画に印をつける
+     ------------------------------------------------------------------ */
+  (function spy() {
+    var links = $$('.side a');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a) { a.classList.remove('is-current'); });
+        var a = map[entry.target.id];
+        if (a) a.classList.add('is-current');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    $$('main section[id]').forEach(function (s) { io.observe(s); });
   })();
 
   /* ------------------------------------------------------------------
