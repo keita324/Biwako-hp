@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>びわ湖大花火大会 2026 | 公式ホームページ</title>
-  <meta name="description" content="びわ湖大花火大会の公式ホームページ。2026年8月6日（木）19:30〜20:30、滋賀県営大津港沖水面一帯で開催。40th Anniversary。">
+  <meta name="description" content="びわ湖大花火大会の公式ホームページ。2026年8月6日（木）19:30〜20:30、滋賀県営大津港沖水面一帯で開催。">
   <meta name="theme-color" content="#0c0a0f">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="びわ湖大花火大会">
@@ -55,7 +55,7 @@
   </div>
 </div>
 
-<!-- ファーストビュー：全画面の動画に、ロゴと開催日時、縦書きのことば、各ページへのリンクを重ねる -->
+<!-- ファーストビュー：全画面の動画に、ロゴと開催日時、各ページへのリンクを重ねる -->
 <section class="hero" id="top" aria-label="びわ湖大花火大会 2026">
   <div class="hero__bg" aria-hidden="true">
     <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.webp">
@@ -64,13 +64,11 @@
   </div>
   <div class="hero__body">
     <div class="hero__main">
-      <p class="hero__anniv" aria-label="40th Anniversary"><span>40<sup>th</sup></span> Anniversary</p>
       <h1 class="hero__logo"><img src="assets/img/logo.png" srcset="assets/img/logo.png 1x, assets/img/logo@2x.webp 2x" alt="びわ湖大花火大会 2026" width="708" height="422"></h1>
       <p class="hero__date">2026年<b>8</b>月<b>6</b>日<span>（木）</span></p>
       <p class="hero__time">19:30〜20:30<small>（予定）</small></p>
       <p class="hero__venue">滋賀県営大津港沖水面一帯</p>
     </div>
-    <p class="hero__copy"><span>視界のすべてが、</span><span>花火になる。</span></p>
     <nav class="hero__nav" aria-label="ページ内のご案内">
       <a href="#about">大会について</a>
       <a href="#outline">開催概要</a>
@@ -106,16 +104,14 @@
     </div>
   </section>
 
-  <!-- 14,000発：小さな窓の花火が、スクロールにあわせて画面いっぱいに広がる -->
+  <!-- 14,000発：全幅の動画の上に数字 -->
   <section class="fill" id="scale" aria-labelledby="fill-title">
-    <div class="fill__stage">
-      <div class="fill__window" aria-hidden="true">
-        <video class="fill__video" muted loop playsinline preload="none" poster="assets/video/fill-poster.webp">
-          <source src="assets/video/fill.mp4" type="video/mp4">
-        </video>
-      </div>
+    <video class="fill__video" muted loop playsinline preload="none" poster="assets/video/fill-poster.webp" aria-hidden="true">
+      <source src="assets/video/fill.mp4" type="video/mp4">
+    </video>
+    <div class="fill__text js-up">
       <h2 class="fill__a" id="fill-title"><span class="fill__num">14,000</span><span class="fill__unit">発の花火が、</span></h2>
-      <p class="fill__b"><span>湖の一面を</span><span>埋め尽くす。</span></p>
+      <p class="fill__b">湖の一面を埋め尽くす。</p>
     </div>
   </section>
 
@@ -283,7 +279,6 @@
 <footer class="footer">
   <div class="footer__photo" aria-hidden="true"><img src="assets/img/photo/footer.webp" alt="" decoding="async"></div>
   <div class="footer__inner">
-    <p class="footer__anniv"><span>40<sup>th</sup></span> Anniversary</p>
     <a href="#top" class="footer__logo"><img src="assets/img/logo.png" srcset="assets/img/logo.png 1x, assets/img/logo@2x.webp 2x" alt="びわ湖大花火大会 2026" width="708" height="422"></a>
     <p class="footer__date">2026年8月6日（木）19:30〜20:30<br>滋賀県営大津港沖水面一帯</p>
     <ul class="footer__nav">

@@ -47,30 +47,6 @@
   })();
 
   /* ------------------------------------------------------------------
-     14,000発：スクロール量にあわせて、花火の窓を画面いっぱいに広げる
-     ------------------------------------------------------------------ */
-  (function fill() {
-    var sec = $('.fill');
-    if (!sec || reduceMotion) return;
-    var ticking = false;
-    function clamp(v) { return Math.max(0, Math.min(1, v)); }
-    function update() {
-      ticking = false;
-      var r = sec.getBoundingClientRect();
-      var range = r.height - window.innerHeight;
-      if (range <= 0) return;
-      var p = clamp(-r.top / range);
-      var e = clamp(p / 0.6); e = e * e * (3 - 2 * e);
-      sec.style.setProperty('--e', e.toFixed(4));
-      sec.style.setProperty('--a', (1 - clamp((p - 0.34) / 0.2)).toFixed(3));
-      sec.style.setProperty('--b', clamp((p - 0.62) / 0.16).toFixed(3));
-    }
-    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-    window.addEventListener('resize', update);
-    update();
-  })();
-
-  /* ------------------------------------------------------------------
      メニュー
      ------------------------------------------------------------------ */
   (function menu() {
