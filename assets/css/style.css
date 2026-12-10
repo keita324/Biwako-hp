@@ -30,7 +30,7 @@
   --side: 0px;
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
-@media (min-width: 1100px) { :root { --rail: 72px; --side: 212px; } }
+@media (min-width: 1100px) { :root { --side: 212px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -237,7 +237,7 @@ body.is-menu-open { overflow: hidden; }
 .label { display: flex; align-items: center; gap: 14px; font-family: var(--ff-mincho); font-size: 14px; font-weight: 600; letter-spacing: .3em; color: var(--water); }
 .label::before { content: ""; width: 34px; height: 1px; background: currentColor; }
 .title, .concept__title, .point__head { word-break: auto-phrase; }
-.title { margin-top: 14px; font-family: var(--ff-mincho); font-size: clamp(26px, 3vw, 44px); font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.title { margin-top: 0; font-family: var(--ff-mincho); font-size: clamp(26px, 3vw, 44px); font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
 
 /* 登場：その場でふわっと */
 .js .js-up { opacity: 0; transform: translateY(12px); transition: opacity 1s ease, transform 1s ease; transition-delay: var(--d, 0s); }
@@ -290,22 +290,23 @@ body.is-menu-open { overflow: hidden; }
 .concept__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-clip-path: url(#biwa); clip-path: url(#biwa); }
 .concept__pin { position: absolute; left: 5%; top: 94.6%; display: flex; align-items: center; gap: 10px; transform: translateY(-50%); font-family: var(--ff-mincho); font-size: 13px; letter-spacing: .2em; white-space: nowrap; color: var(--water); }
 .concept__pin::before { content: ""; width: 26px; height: 1px; background: currentColor; }
-.concept__title { margin-top: 22px; font-family: var(--ff-mincho); font-size: clamp(34px, 4.6vw, 70px); font-weight: 700; letter-spacing: .12em; line-height: 1.45; }
-.concept__title span { display: block; }
-.concept__title span + span { padding-left: 1.2em; }
+.concept__title { margin-top: 0; font-family: var(--ff-mincho); font-size: clamp(25px, 3.6vw, 56px); font-weight: 700; letter-spacing: .12em; line-height: 1.45; }
+.concept__title span { display: block; white-space: nowrap; }
+.concept__title span:first-child { font-size: 1.3em; letter-spacing: .04em; }
 .concept__body { margin-top: clamp(28px, 3.4vw, 52px); font-family: var(--ff-mincho); font-size: clamp(15.5px, 1.25vw, 18px); font-weight: 500; letter-spacing: .16em; line-height: 2.3; }
 .concept__body .gap { margin-top: 1.5em; }
 @media (max-width: 799px) {
   .concept__inner { grid-template-columns: 1fr; }
   .concept__lake { width: min(62%, 280px); order: 2; margin-top: 12px; }
-  .concept__title span + span { padding-left: .8em; }
+  
   .concept__body { letter-spacing: .1em; line-height: 2.15; }
 }
 
 /* --------------------------------------------------------------------------
    みどころ
    -------------------------------------------------------------------------- */
-.points { padding: clamp(64px, 8vw, 120px) 0 clamp(40px, 5vw, 80px); background: var(--bg-2); }
+.points { padding: 0 0 clamp(40px, 5vw, 80px); background: var(--bg-2); }
+.point--full { margin-top: 0; }
 .point { position: relative; margin-top: clamp(40px, 6vw, 96px); }
 .point__head { font-family: var(--ff-mincho); font-size: clamp(22px, 2.5vw, 36px); font-weight: 700; letter-spacing: .14em; line-height: 1.6; }
 .point__head span { display: block; }
@@ -313,10 +314,10 @@ body.is-menu-open { overflow: hidden; }
 .point__text { margin-top: 18px; font-size: clamp(14.5px, 1.1vw, 16px); line-height: 2.1; color: rgba(241, 237, 228, .88); }
 
 /* 14,000発：画面幅いっぱいの動画 */
-.point--full { display: grid; align-items: end; min-height: clamp(480px, 86vh, 820px); overflow: hidden; }
+.point--full { display: grid; align-items: end; min-height: clamp(360px, 70vh, 720px); overflow: hidden; }
 .point--full .point__media { position: absolute; inset: 0; }
 .point--full video { width: 100%; height: 100%; object-fit: cover; }
-.point--full .point__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 10, 23, .25) 0, rgba(6, 10, 23, .1) 40%, rgba(6, 10, 23, .82) 100%); }
+.point--full .point__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--bg-2) 0, rgba(11, 20, 48, 0) 18%, rgba(11, 20, 48, 0) 82%, var(--bg-2) 100%); }
 .point__over { position: relative; padding: 60px 0 clamp(36px, 5vw, 72px); text-shadow: 0 2px 20px rgba(3, 5, 12, .9); }
 .point__num { display: flex; align-items: baseline; gap: .08em; font-family: var(--ff-mincho); line-height: 1; }
 .point__num b { font-size: clamp(84px, 14vw, 220px); font-weight: 800; letter-spacing: .01em; }
@@ -342,7 +343,7 @@ body.is-menu-open { overflow: hidden; }
    -------------------------------------------------------------------------- */
 .outline { padding: clamp(64px, 8vw, 120px) 0; background: var(--bg); }
 .outline__inner { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
-.outline__list { margin-top: clamp(24px, 3vw, 40px); border-top: 1px solid var(--line); }
+.outline__list { margin-top: clamp(20px, 2.4vw, 32px); border-top: 1px solid var(--line); }
 .outline__list > div { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .outline__list dt { font-size: 13px; font-weight: 700; letter-spacing: .2em; color: var(--water); }
 .outline__list dd { font-family: var(--ff-mincho); font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; letter-spacing: .1em; line-height: 1.6; }
