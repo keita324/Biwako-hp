@@ -27,29 +27,47 @@
   })();
 
   /* ------------------------------------------------------------------
-     ファーストビューの写真切り替え
+     動画：画面に入っている間だけ再生する
      ------------------------------------------------------------------ */
-  (function slides() {
-    var items = $$('.hero__slide');
-    if (items.length < 2) return;
-    window.addEventListener('load', function () {
-      items.forEach(function (el) {
-        var img = $('img', el);
-        if (img && img.dataset.srcset) img.srcset = img.dataset.srcset;
-        if (img && img.dataset.src) img.src = img.dataset.src;
+  (function videos() {
+    var list = $$('.hero__video, .fill__video');
+    if (!list.length) return;
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      list.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var v = entry.target;
+        if (entry.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.pause();
       });
-    });
-    if (reduceMotion) return;
-    var index = 0;
-    setInterval(function () {
-      if (document.hidden) return;
-      var next = (index + 1) % items.length;
-      var img = $('img', items[next]);
-      if (!img || !img.complete || !img.naturalWidth) return;
-      items[index].classList.remove('is-active');
-      items[next].classList.add('is-active');
-      index = next;
-    }, 7000);
+    }, { rootMargin: '25% 0px 25% 0px' });
+    list.forEach(function (v) { v.muted = true; io.observe(v); });
+  })();
+
+  /* ------------------------------------------------------------------
+     14,000発：スクロール量にあわせて、花火の窓を画面いっぱいに広げる
+     ------------------------------------------------------------------ */
+  (function fill() {
+    var sec = $('.fill');
+    if (!sec || reduceMotion) return;
+    var ticking = false;
+    function clamp(v) { return Math.max(0, Math.min(1, v)); }
+    function update() {
+      ticking = false;
+      var r = sec.getBoundingClientRect();
+      var range = r.height - window.innerHeight;
+      if (range <= 0) return;
+      var p = clamp(-r.top / range);
+      var e = clamp(p / 0.6); e = e * e * (3 - 2 * e);
+      sec.style.setProperty('--e', e.toFixed(4));
+      sec.style.setProperty('--a', (1 - clamp((p - 0.34) / 0.2)).toFixed(3));
+      sec.style.setProperty('--b', clamp((p - 0.62) / 0.16).toFixed(3));
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   })();
 
   /* ------------------------------------------------------------------
