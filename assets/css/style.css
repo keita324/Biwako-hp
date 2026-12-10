@@ -191,7 +191,7 @@ body.is-menu-open { overflow: hidden; }
 /* --------------------------------------------------------------------------
    背景（固定）の動画
    -------------------------------------------------------------------------- */
-.stage { position: fixed; inset: 0; z-index: -1; background: #03050c; }
+.stage { position: absolute; inset: 0; z-index: 0; background: #03050c; }
 .stage__video { width: 100%; height: 100%; object-fit: cover; }
 .stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(3, 5, 12, .5) 0, rgba(3, 5, 12, .12) 30%, rgba(3, 5, 12, .2) 65%, rgba(3, 5, 12, .8) 100%); }
 
@@ -253,7 +253,8 @@ body.is-menu-open { overflow: hidden; }
   padding: 96px calc(var(--side) + var(--gutter)) 120px calc(var(--rail) + var(--gutter));
   text-align: center;
 }
-.hero__main { display: flex; flex-direction: column; align-items: center; }
+.hero__main, .hero__news, .photo-note--hero { z-index: 1; }
+.hero__main { position: relative; display: flex; flex-direction: column; align-items: center; }
 .hero__logo { width: min(600px, 80vw, 58vh); }
 .hero__logo img { width: 100%; filter: drop-shadow(0 6px 30px rgba(3, 5, 12, .75)); }
 .hero__date, .hero__time, .hero__venue { text-shadow: 0 2px 16px rgba(3, 5, 12, .95); }
@@ -296,8 +297,13 @@ body.is-menu-open { overflow: hidden; }
 .concept__body { margin-top: clamp(28px, 3.4vw, 52px); font-family: var(--ff-mincho); font-size: clamp(15.5px, 1.25vw, 18px); font-weight: 500; letter-spacing: .16em; line-height: 2.3; }
 .concept__body .gap { margin-top: 1.5em; }
 @media (max-width: 799px) {
-  .concept__inner { grid-template-columns: 1fr; }
-  .concept__lake { width: min(62%, 280px); order: 2; margin-top: 12px; }
+  .concept { padding-top: 88px; scroll-margin-top: 0; }
+  .concept__inner { grid-template-columns: 1fr; row-gap: 0; }
+  .concept__text { display: contents; }
+  .concept__lake { grid-area: 1 / 1; width: min(82vw, 360px); }
+  .concept__title { grid-area: 1 / 1; align-self: center; justify-self: center; z-index: 1; margin-top: -10%; text-align: center; font-size: clamp(24px, 7vw, 34px); text-shadow: 0 2px 18px rgba(3, 5, 12, .95), 0 0 40px rgba(3, 5, 12, .9); }
+  .concept__title span:first-child { font-size: 1.9em; line-height: 1.15; }
+  .concept__body { margin-top: 36px; }
   
   .concept__body { letter-spacing: .1em; line-height: 2.15; }
 }
@@ -305,7 +311,7 @@ body.is-menu-open { overflow: hidden; }
 /* --------------------------------------------------------------------------
    みどころ
    -------------------------------------------------------------------------- */
-.points { padding: 0 0 clamp(40px, 5vw, 80px); background: var(--bg-2); }
+.points { padding: clamp(24px, 3vw, 40px) 0 clamp(56px, 7vw, 100px); background: var(--bg-2); }
 .point--full { margin-top: 0; }
 .point { position: relative; margin-top: clamp(40px, 6vw, 96px); }
 .point__head { font-family: var(--ff-mincho); font-size: clamp(22px, 2.5vw, 36px); font-weight: 700; letter-spacing: .14em; line-height: 1.6; }
@@ -413,7 +419,7 @@ body.is-menu-open { overflow: hidden; }
 }
 
 
-.ticket { padding: clamp(72px, 9vw, 140px) 0; background: rgba(6, 10, 23, .62); }
+.ticket { padding: clamp(64px, 8vw, 120px) 0; background: var(--bg-2); }
 .ticket .stub { margin-top: clamp(24px, 3vw, 40px); }
 
 /* --------------------------------------------------------------------------
@@ -473,11 +479,7 @@ body.is-menu-open { overflow: hidden; }
 }
 
 
-.place__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: clamp(24px, 3vw, 40px); }
-.place__lake { flex: none; width: clamp(64px, 9vw, 128px); height: auto; overflow: visible; }
-.place__lake path { fill: var(--lake); stroke: var(--water); stroke-width: 6; }
-.place__dot { fill: var(--red); }
-.place__ring { fill: none; stroke: var(--red); stroke-width: 6; opacity: .7; }
+.place__head { margin-bottom: clamp(24px, 3vw, 40px); }
 
 /* --------------------------------------------------------------------------
    観覧のご注意：明るい紙面

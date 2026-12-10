@@ -23,12 +23,6 @@
 
 <a class="skip" href="#main">本文へ移動</a>
 
-<!-- 背景（固定）：花火の動画。ファーストビューとチケットの区画で見える -->
-<div class="stage" aria-hidden="true">
-  <video class="stage__video" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.webp">
-    <source src="assets/video/hero.mp4" type="video/mp4">
-  </video>
-</div>
 
 <!-- びわ湖の形（写真や動画を湖の形に切り抜くために使う） -->
 <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
@@ -84,6 +78,12 @@
 
   <!-- ファーストビュー -->
   <section class="hero" id="top" aria-label="びわ湖大花火大会 2026">
+    <!-- 背景：花火の動画（ファーストビューの中だけ） -->
+    <div class="stage" aria-hidden="true">
+      <video class="stage__video" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.webp">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero__main">
       <h1 class="hero__logo"><img src="assets/img/logo.png" srcset="assets/img/logo.png 1x, assets/img/logo@2x.webp 2x" alt="びわ湖大花火大会 2026" width="708" height="422"></h1>
       <p class="hero__date">2026年<b>8</b>月<b>6</b>日<span>（木）</span></p>
@@ -105,20 +105,23 @@
       </div>
       <div class="concept__text">
         <h2 class="concept__title js-up" id="concept-title"><span>14,000発</span><span>湖の一面を埋め尽くす</span></h2>
+        <div class="concept__body js-up">
+          <p>日本でいちばん大きな湖、びわ湖。</p>
+          <p>その南の端、大津の港の沖から</p>
+          <p>14,000発の花火が上がります。</p>
+          <p class="gap">夜空にひらいた光は</p>
+          <p>そのまま水面に映り、</p>
+          <p>湖の一面を埋め尽くしていく。</p>
+          <p class="gap">見上げても、見わたしても、花火。</p>
+          <p>湖ごと花火になる夜を、</p>
+          <p>滋賀・大津で。</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- みどころ -->
   <section class="points" id="points" aria-label="みどころ">
-    <article class="point point--full">
-      <div class="point__media">
-        <video class="js-video" muted loop playsinline preload="none" poster="assets/video/fill-poster.webp" aria-hidden="true">
-          <source src="assets/video/fill.mp4" type="video/mp4">
-        </video>
-      </div>
-    </article>
-
     <article class="point point--left">
       <figure class="point__photo js-up"><img src="assets/img/photo/mirror.webp" alt="湖面に映る色とりどりの花火" decoding="async"></figure>
       <div class="point__body js-up">
@@ -210,14 +213,8 @@
   <section class="place" id="place" aria-labelledby="place-title">
     <div class="inner">
       <div class="place__head">
-        <div>
           <h2 class="title js-up" id="place-title">会場・アクセス</h2>
         </div>
-        <svg class="place__lake js-up" viewBox="-30 -30 699 1060" role="img" aria-label="びわ湖の形と大津港の位置">
-          <path d="M0 940L22 953L49 957L56 984L68 1000L74 999L77 975L72 972L76 964L85 964L94 948L90 938L83 935L89 926L87 916L80 902L71 899L89 881L87 872L107 857L115 835L110 824L126 826L120 832L127 833L135 824L133 807L125 803L118 789L129 750L125 743L132 732L142 727L158 738L170 739L178 731L185 735L178 730L185 727L183 712L196 696L227 713L235 711L245 691L274 694L292 702L307 696L316 679L304 662L305 645L311 640L310 628L329 608L350 611L358 604L352 594L343 594L345 586L354 581L357 589L370 589L385 577L383 562L424 553L452 539L448 536L533 485L549 465L588 440L595 431L587 434L609 413L603 403L626 366L630 352L626 346L639 323L639 283L626 267L617 268L608 251L590 241L560 236L563 241L545 240L549 234L543 238L548 224L544 208L523 186L514 167L516 153L502 137L505 133L502 122L520 112L510 91L511 74L504 67L509 59L509 35L495 21L485 30L477 25L470 1L474 0L461 4L467 24L459 36L464 51L442 76L445 96L459 98L446 135L430 132L436 120L435 107L410 110L413 106L406 101L408 94L403 84L406 70L418 71L418 59L410 56L405 61L402 52L397 52L389 59L370 118L349 124L339 99L329 96L310 111L307 124L292 130L279 150L277 158L285 173L285 197L289 202L277 205L269 218L270 256L284 261L299 281L318 296L326 343L336 355L333 368L336 372L329 375L325 370L328 376L323 374L323 373L324 371L324 370L308 372L284 400L259 397L235 415L240 419L244 442L179 484L170 505L156 518L159 538L122 566L117 582L107 581L99 591L87 627L99 657L118 674L101 691L99 706L111 731L107 730L104 747L97 749L85 774L80 769L68 777L77 783L71 794L58 804L54 801L58 811L44 823L48 829L42 839L44 845L31 849L30 865L24 866L22 881L14 884L12 906L16 917L5 923L0 940Z"/>
-          <circle class="place__ring" cx="10" cy="946" r="44"/>
-          <circle class="place__dot" cx="10" cy="946" r="14"/>
-        </svg>
       </div>
       <div class="tabs" role="tablist" aria-label="会場・アクセス">
         <button type="button" class="tabs__btn is-active" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true">会場マップ</button>
