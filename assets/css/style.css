@@ -22,7 +22,7 @@
   --paper-sub: #5d6478;
 
   --ff-mincho: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
-  --ff-sans: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --ff-sans: var(--ff-mincho);
   --ff-latin: "Shippori Mincho B1", serif;
 
   --gutter: clamp(20px, 5vw, 72px);
@@ -33,6 +33,7 @@
 @media (min-width: 1100px) { :root { --side: 212px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
+section[id] { scroll-margin-top: 96px; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -403,9 +404,6 @@ body.is-menu-open { overflow: hidden; }
 .stub__logo { width: min(170px, 80%); }
 .stub__day { font-family: var(--ff-latin); font-style: italic; font-size: 30px; letter-spacing: .04em; line-height: 1.2; color: var(--gold-2); }
 .stub__time { font-size: 15.5px; letter-spacing: .2em; color: var(--sub); }
-.ticket__links { display: flex; flex-wrap: wrap; gap: 12px 36px; margin-top: 28px; }
-.ticket__links a { font-size: 15.5px; letter-spacing: .1em; color: var(--gold-2); text-decoration: underline; text-underline-offset: .4em; text-decoration-color: rgba(230, 208, 160, .35); transition: text-decoration-color .3s; }
-.ticket__links a:hover { text-decoration-color: currentColor; }
 @media (max-width: 799px) {
   .stub { grid-template-columns: 1fr; }
   .stub__main { border-radius: 6px 6px 0 0; }
@@ -416,7 +414,7 @@ body.is-menu-open { overflow: hidden; }
   .stub__side::after { right: -14px; bottom: auto; }
   .stub__logo { width: 110px; }
   .stub__day { font-size: 26px; }
-  .ticket__links { flex-direction: column; }
+  .stub__main .btn { padding: 0 20px; letter-spacing: .1em; }
 }
 
 
@@ -476,6 +474,8 @@ body.is-menu-open { overflow: hidden; }
 .access__map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 899px) {
   .access { grid-template-columns: 1fr; }
+  .access__list > div { grid-template-columns: 88px 1fr; }
+  .access__list dd { font-size: 17px; letter-spacing: .02em; }
   #panel-map:not([hidden]) { grid-template-columns: 1fr; }
 }
 
